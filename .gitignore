@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# VSCode
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyTorch model weights
+*.pth
+*.pt
+
+# 영상/데이터
+data/
+videos/
+
+# 결과 이미지/출력
+output/
+results/
